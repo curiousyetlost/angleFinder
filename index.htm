@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=10.0" />
+		<title>find an angle</title>
+		<script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+		<script src="cookies.min.js"></script>
+		<script src="script.js"></script>
+		<link rel="stylesheet" href="fontHugeIcons.css" />
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<container>
+			<line id="lineAngle"></line>
+			<line id="lineHorizontal"></line>
+		</container>
+		<box id="boxAngle"><span id="angleNumber">30</span>&deg;</box>
+		<box id="boxChange">
+			<icon class="icon iconAngle"></icon>
+			<div class="selector">
+				<input type="range" min="0" max="180" value="30" class="select" id="angle" step="0.1" />
+			</div>
+			<icon class="icon iconThickness"></icon>
+			<div class="selector">
+				<input type="range" min="1" max="20" value="3" class="select" id="thickness" />
+			</div>
+			<icon class="icon iconColor"></icon>
+			<colors>
+				<color value="pink"></color>
+				<color value="red"></color>
+				<color value="orange"></color>
+				<color value="green"></color>
+				<color value="cyan"></color>
+				<color value="blue"></color>
+				<color value="purple"></color>
+			</colors>
+		</box>
+		<box id="boxActions">
+			<icon class="icon iconPrint" title="print"></icon>
+			<icon class="toggleMode icon" title="toggle light/dark mode"></icon>
+		</box>
+		<copyright>
+			&copy; <a href="https://avisato.com" target="_blank">avi sato</a>. creative commons attribution-noncommercial-noderivatives.
+			<a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" aria-label="creative commons by-nc-nd documentation">
+				<ccImage alt="creative commons logo"> </ccImage>
+			</a>
+		</copyright>
+	</body>
+</html>

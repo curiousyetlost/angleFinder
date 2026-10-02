@@ -1,0 +1,311 @@
+:root {
+	--primaryColor: rgb(13 77 130);
+	--secondaryColor: rgb(59 148 209);
+	--darkBackground: rgb(13 13 13);
+	--lightBackground: rgb(238 238 241);
+	--lightForeground: rgb(13 13 13);
+	--darkForeground: rgb(238 238 241);
+
+	--pinkPrimary: rgb(195 93 163);
+	--pinkSecondary: rgb(222 143 189);
+
+	--redPrimary: rgb(145 25 45);
+	--redSecondary: rgb(204 70 98);
+
+	--orangePrimary: rgb(146 45 30);
+	--orangeSecondary: rgb(202 74 61);
+
+	--greenPrimary: rgb(10 138 68);
+	--greenSecondary: rgb(88 188 119);
+
+	--cyanPrimary: rgb(0 142 142);
+	--cyanSecondary: rgb(60 191 190);
+
+	--bluePrimary: rgb(13 77 130);
+	--blueSecondary: rgb(59 148 209);
+
+	--purplePrimary: rgb(52 44 129);
+	--purpleSecondary: rgb(103 103 175);
+}
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	outline: none;
+	color: inherit;
+	font-family: inherit;
+	font-smooth: always;
+	-webkit-font-smoothing: antialiased;
+	text-wrap: pretty;
+	line-height: inherit;
+	transition: all 0.2s ease-in-out;
+	corner-shape: squircle;
+}
+body {
+	overflow: hidden;
+	position: absolute;
+	display: grid;
+	height: 100svh;
+	width: 100svw;
+	place-items: center;
+	font-family: "Montserrat", sans-serif;
+	font-weight: 400;
+	font-size: 18px;
+	line-height: 1.2;
+}
+container {
+	z-index: -10;
+	display: grid;
+	position: absolute;
+	height: 100%;
+	width: 100%;
+	place-items: center;
+	overflow: hidden;
+}
+line {
+	transition: none;
+	position: absolute;
+	width: 10000vw;
+	height: 0px;
+	border: 3px solid rgb(from var(--primaryColor) r g b / 70%);
+	transform-origin: center center;
+}
+#lineAngle {
+	transform: rotate(-30deg);
+}
+box,
+box:before {
+	border-radius: 14px;
+}
+box {
+	background-color: rgb(from var(--primaryColor) r g b / 30%);
+	padding: 9px 17px;
+	text-align: center;
+	position: absolute;
+}
+#boxAngle {
+	right: 20px;
+	top: 20px;
+	font-size: 140%;
+}
+#boxChange {
+	left: 20px;
+	top: 20px;
+	display: grid;
+	grid-template-columns: auto 1fr;
+	place-items: center;
+	gap: 12px;
+}
+#boxActions {
+	right: 20px;
+	bottom: 20px;
+	display: grid;
+	place-items: center;
+}
+box:before {
+	z-index: -1;
+	position: absolute;
+	left: 0;
+	top: 0;
+	content: "";
+	width: 100%;
+	height: 100%;
+}
+.selector {
+	width: 40vw;
+	padding-bottom: 9px;
+}
+
+.select {
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	appearance: none;
+	width: 100%;
+	height: 2px;
+	background-color: rgb(from var(--primaryColor) r g b / 30%);
+	border-radius: 4px;
+}
+
+.select::-webkit-slider-thumb {
+	-webkit-appearance: none;
+	appearance: none;
+	width: 11px;
+	height: 22px;
+	border-radius: 7px;
+	background-color: rgb(from var(--primaryColor) r g b / 50%);
+	cursor: pointer;
+}
+.select::-webkit-slider-thumb:hover {
+	filter: brightness(1.2);
+	transform: scale(1.2);
+}
+.select::-webkit-slider-thumb:active {
+	filter: brightness(1.5);
+	transform: scale(1.2);
+}
+
+.select::-moz-range-thumb {
+	-webkit-appearance: none;
+	appearance: none;
+	width: 11px;
+	height: 22px;
+	border-radius: 7px;
+	background-color: rgb(from var(--primaryColor) r g b / 50%);
+	cursor: pointer;
+}
+.select::-moz-range-thumb:hover {
+	filter: brightness(1.2);
+	transform: scale(1.2);
+}
+.select::-moz-range-thumb:active {
+	filter: brightness(1.5);
+	transform: scale(1.2);
+}
+
+.icon {
+	margin-bottom: -15%;
+}
+.icon:before,
+.icon:after {
+	font-family: "hugeicons-stroke-rounded";
+	font-size: 120%;
+}
+.iconAngle:before {
+	content: "\f15c6";
+}
+.iconThickness:before {
+	content: "\f22e6";
+}
+.iconPrint:before {
+	content: "\f23a7";
+}
+.iconColor:before {
+	content: "\f22a4";
+}
+
+copyright {
+	font-size: 12px;
+	font-weight: 500;
+	position: absolute;
+	left: 20px;
+	bottom: 20px;
+	max-width: 60vw;
+	text-wrap: balance;
+}
+
+.light .toggleMode:before {
+	content: "\f2725";
+}
+.dark .toggleMode:before {
+	content: "\f2174";
+}
+#boxActions {
+	display: flex;
+	gap: 14px;
+	padding-bottom: 15px;
+}
+#boxActions icon {
+	cursor: pointer;
+}
+
+/* display colors */
+colors {
+	/*justify-self: flex-start;*/
+	display: flex;
+	gap: 11px;
+}
+colors color {
+	display: inline-block;
+	border-radius: 7px;
+	height: 1.1lh;
+	width: 1.1lh;
+	cursor: pointer;
+}
+color[value="pink"] {
+	background-color: rgb(from var(--pinkPrimary) r g b / 70%);
+}
+color[value="red"] {
+	background-color: rgb(from var(--redPrimary) r g b / 70%);
+}
+color[value="orange"] {
+	background-color: rgb(from var(--orangePrimary) r g b / 70%);
+}
+color[value="green"] {
+	background-color: rgb(from var(--greenPrimary) r g b / 70%);
+}
+color[value="cyan"] {
+	background-color: rgb(from var(--cyanPrimary) r g b / 70%);
+}
+color[value="blue"] {
+	background-color: rgb(from var(--bluePrimary) r g b / 70%);
+}
+color[value="purple"] {
+	background-color: rgb(from var(--purplePrimary) r g b / 70%);
+}
+
+#boxActions icon:hover {
+	filter: brightness(1.3);
+	transform: scale(1.2);
+}
+color:hover {
+	filter: brightness(1.2);
+	transform: scale(1.1);
+}
+
+/* dark/light colors */
+body.light {
+	background: rgb(from var(--lightBackground) r g b / 100%);
+	color: rgb(from var(--lightForeground) r g b / 100%);
+}
+body.dark {
+	background: rgb(from var(--darkBackground) r g b / 100%);
+	color: rgb(from var(--secondaryColor) r g b / 80%);
+}
+.dark box:before {
+	background-color: rgb(from var(--darkBackground) r g b / 50%);
+}
+.light box:before {
+	background-color: rgb(from var(--lightBackground) r g b / 80%);
+}
+.light #boxAngle {
+	color: rgb(from var(--primaryColor) r g b / 80%);
+}
+.dark #boxAngle {
+	color: rgb(from var(--secondaryColor) r g b / 80%);
+}
+.light .icon:after,
+.light .icon:before {
+	color: rgb(from var(--primaryColor) r g b / 80%);
+}
+.dark .icon:after,
+.dark .icon:before {
+	color: rgb(from var(--primaryColor) r g b / 100%);
+}
+
+@media print {
+	body,
+	html {
+		width: 100%;
+		height: 100%;
+	}
+	#boxChange,
+	#boxActions {
+		display: none;
+	}
+	*,
+	*:before,
+	*:after {
+		background: transparent !important;
+		color: rgb(0 0 0/100%) !important;
+	}
+	line {
+		border-color: rgb(0 0 0/100%) !important;
+	}
+	#boxAngle {
+		font-size: 240%;
+	}
+	copyright {
+		font-size: 8px;
+	}
+}
